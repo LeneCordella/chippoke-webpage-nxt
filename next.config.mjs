@@ -13,6 +13,7 @@ const withNextIntl = createNextIntlPlugin();
 
 const nextConfig = {
   experimental: {
+    agentUpgrade: "security",
     staleTimes: {
       dynamic: 0,
     },
