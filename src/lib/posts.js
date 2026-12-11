@@ -1,5 +1,5 @@
 import { ID, Query, Permission, Role } from "appwrite";
-import { tablesDB } from "./appwrite";
+import { tablesDB } from "@/lib/appwrite";
 
 const DB = process.env.NEXT_PUBLIC_APPWRITE_DATABASE_ID;
 const TABLE = process.env.NEXT_PUBLIC_APPWRITE_TABLE_ID;

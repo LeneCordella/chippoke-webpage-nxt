@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
-import { useAuth } from "../context/AuthContext";
-import { listPosts, createPost, deletePost } from "../lib/posts";
+import { useAuth } from "@/providers/AuthProvider";
+import { listPosts, createPost, deletePost } from "@/lib/posts";
 
 export default function Teste() {
   const { user } = useAuth();

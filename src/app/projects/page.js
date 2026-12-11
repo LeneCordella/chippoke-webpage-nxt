@@ -1,5 +1,5 @@
-import projects from "../data/projects";
-import styles from "../page.module.css";
+import projects from "@/data/projects";
+import styles from "./page.module.css";
 import { useTranslations } from "next-intl";
 
 export default function Projects() {

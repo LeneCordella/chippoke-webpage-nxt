@@ -1,5 +1,5 @@
 import { useTranslations } from "next-intl";
-import PostList from "./components/PostList/PostList";
+import PostList from "@/components/PostList/PostList";
 
 export default function Home() {
   const t = useTranslations("HomePage");

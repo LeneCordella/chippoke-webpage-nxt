@@ -8,8 +8,7 @@ const projectId =
 
 const client = new Client()
   .setEndpoint(endpoint)
-  .setProject(projectId)
-  .setProject(process.env.NEXT_PUBLIC_APPWRITE_PROJECT_ID);
+  .setProject(projectId);
 
 export const account = new Account(client);
 export const tablesDB = new TablesDB(client);

@@ -2,8 +2,8 @@
 
 import Link from "next/link";
 import { useTranslations } from "next-intl";
-import { useAuth } from "@/app/context/AuthContext";
-import LanguageSelector from "../LanguageSelector/LanguageSelector";
+import { useAuth } from "@/providers/AuthProvider";
+import LanguageSelector from "@/components/LanguageSelector/LanguageSelector";
 import styles from "./NavBar.module.css";
 
 export default function Navbar() {

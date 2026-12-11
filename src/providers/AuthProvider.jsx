@@ -1,6 +1,7 @@
 "use client";
 import { createContext, useContext, useEffect, useState } from "react";
-import { account } from "../lib/appwrite";
+import { OAuthProvider } from "appwrite";
+import { account } from "@/lib/appwrite";
 
 const AuthContext = createContext(null);
 
@@ -12,7 +13,7 @@ export function AuthProvider({ children }) {
     try {
       setUser(await account.get());
     } catch {
-      setUser(null); // visitante (401 é esperado)
+      setUser(null);
     } finally {
       setLoading(false);
     }
@@ -22,9 +23,9 @@ export function AuthProvider({ children }) {
     refresh();
   }, []);
 
-  async function login() {
+  function login() {
     account.createOAuth2Session({
-      provider: "google",
+      provider: OAuthProvider.Google,
       success: window.location.origin,
       failure: `${window.location.origin}/login`,
     });
@@ -42,4 +43,12 @@ export function AuthProvider({ children }) {
   );
 }
 
-export const useAuth = () => useContext(AuthContext);
+export function useAuth() {
+  const context = useContext(AuthContext);
+
+  if (!context) {
+    throw new Error("useAuth must be used within AuthProvider");
+  }
+
+  return context;
+}
