@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import client from "../../../appwrite";
+import client from "../../lib/appwrite";
 
 export default function AppwritePing() {
   const [status, setStatus] = useState("Checking Appwrite connection...");

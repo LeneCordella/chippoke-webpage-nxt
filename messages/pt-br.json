@@ -6,7 +6,8 @@
     "brand": "Meu Site",
     "home": "Início",
     "about": "Sobre",
-    "projects": "Projetos"
+    "projects": "Projetos",
+    "login": "Entrar"
   },
   "HomePage": {
     "title": "Home",

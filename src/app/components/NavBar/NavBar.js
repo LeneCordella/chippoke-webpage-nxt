@@ -2,11 +2,13 @@
 
 import Link from "next/link";
 import { useTranslations } from "next-intl";
+import { useAuth } from "@/app/context/AuthContext";
 import LanguageSelector from "../LanguageSelector/LanguageSelector";
 import styles from "./NavBar.module.css";
 
 export default function Navbar() {
   const t = useTranslations("Navbar");
+  const { user, loading, login, logout } = useAuth();
 
   return (
     <nav className={styles.navbar}>
@@ -17,8 +19,16 @@ export default function Navbar() {
           <Link href="/projects">{t("projects")}</Link>
           <Link href="/login">{t("login")}</Link>
         </div>
-
         <LanguageSelector />
+
+        {loading ? null : user ? (
+          <>
+            <span>{user.name}</span>
+            <button onClick={logout}>Sair</button>
+          </>
+        ) : (
+          <button onClick={login}>Entrar</button>
+        )}
       </div>
     </nav>
   );
