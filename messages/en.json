@@ -23,5 +23,20 @@
     "title": "Projects",
     "description": "Check out my projects.",
     "content": "This page showcases my recent projects and contributions."
+  },
+  "PostForm": {
+    "newPost": "New Post",
+    "title": "Title",
+    "slug": "Slug",
+    "category": "Category",
+    "status": "Status",
+    "excerpt": "Excerpt",
+    "content": "Content",
+    "saving": "Saving...",
+    "savePost": "Save post",
+    "mustBeLoggedIn": "You must be logged in to create a post."
+  },
+  "PostList": {
+    "noPosts": "No posts found."
   }
 }

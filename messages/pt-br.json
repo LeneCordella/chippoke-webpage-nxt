@@ -23,5 +23,20 @@
     "title": "Projetos",
     "description": "Confira meus projetos.",
     "content": "Esta página apresenta meus projetos recentes e contribuições."
+  },
+  "PostForm": {
+    "newPost": "Nova postagem",
+    "title": "Título",
+    "slug": "Slug",
+    "category": "Categoria",
+    "status": "Status",
+    "excerpt": "Resumo",
+    "content": "Conteúdo",
+    "saving": "Salvando...",
+    "savePost": "Salvar postagem",
+    "mustBeLoggedIn": "Você deve estar logado para criar uma postagem."
+  },
+  "PostList": {
+    "noPosts": "Nenhuma postagem encontrada."
   }
 }

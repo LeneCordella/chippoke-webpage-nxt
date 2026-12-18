@@ -77,3 +77,12 @@ export async function deletePost(rowId) {
     rowId,
   });
 }
+
+export async function getPostBySlug(slug) {
+  const res = await tablesDB.listRows({
+    databaseId: DB,
+    tableId: TABLE,
+    queries: [Query.equal("slug", slug), Query.limit(1)],
+  });
+  return res.rows[0] ?? null;
+}
